@@ -20,6 +20,8 @@ Click on any day to view the source codes.
 | Day 6 | 📁 [DAY_6](./DAY_6) |
 | Day 7 | 📁 [DAY_7](./DAY_7) |
 | Day 8 | 📁 [DAY_8](./DAY_8) |
+| Day 8 | 📁 [DAY_9](./DAY_9) |
+| Day 8 | 📁 [DAY_10](./DAY_10) |
 
 ---
 
@@ -31,6 +33,18 @@ Click on any day to view the source codes.
 - Functions
 - Arrays
 - Structure
+- Function Overloading
+- Constructor Overloading
+- Destructors
+- Static Data Members and Static Member Functions
+- Friend Functions
+- Dynamic Memory Allocation (new and delete)
+- OOP Inheritance
+- Operator Overloading (Binary +)
+- Polymorphism (Compile-time and Runtime)
+- Virtual Functions
+- Exception Handling (try, throw, catch)
+- File Handling (ifstream, ofstream)
 
 ---
 
